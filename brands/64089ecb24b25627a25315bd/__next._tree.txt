@@ -1,0 +1,6 @@
+:HL["/freshcart/_next/static/chunks/2q6gohlfolkwt.css","style"]
+:HC["/",""]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":{"n":"id","t":"d","k":"64089ecb24b25627a25315bd","s":[]},"h":96,"c":"$Q3"}]]
+1:[["children",{"s":"brands","h":96,"c":"$Q2"}]]
+0:{"b":"Fk4e4DPGNDy1-UZGbAETF","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
