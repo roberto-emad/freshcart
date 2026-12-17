@@ -1,0 +1,352 @@
+body:has(dialog[open]) {
+  overflow: hidden;
+}
+dialog.drawer {
+  position: fixed;
+  inset: 0;
+  margin: 0;
+  margin-inline-start: auto;
+  width: min(465px, 100%);
+  height: 100dvh;
+  max-height: none;
+  max-width: none;
+  border-radius: 0;
+  padding: 0;
+}
+.drawerBody {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  padding: 24px;
+}
+.drawerHeading,
+.drawerActions {
+  flex-shrink: 0;
+}
+.drawerHeading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #809c933b;
+  padding-bottom: 17px;
+}
+.drawerHeading h2 {
+  margin: 0;
+  font-size: 24px;
+}
+.drawerItems {
+  overflow-y: auto;
+  flex: 1;
+}
+.drawer .basketItem {
+  grid-template-columns: 80px minmax(0, 1fr) auto;
+  gap: 12px;
+}
+.drawer .basketItem img {
+  width: 80px;
+  height: 96px;
+}
+.drawer .basketItem a,
+.drawer .basketItem b {
+  font-size: 14px;
+}
+.drawerActions {
+  text-align: center;
+  border-top: 1px solid #809c933b;
+}
+.drawerActions .btn {
+  margin: 0 0 16px;
+  width: 100%;
+}
+.drawerActions b {
+  font-size: 21px;
+}
+.drawerBody > p {
+  color: #bf5934;
+}
+.drawer[open] {
+  animation: drawer-in 0.2s ease-out;
+}
+@keyframes drawer-in {
+  from {
+    opacity: 0.1;
+    transform: translateY(12px);
+  }
+}
+.compareLink {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 14px;
+  color: var(--green);
+  font-weight: 650;
+}
+.comparison thead a {
+  display: block;
+  min-height: 260px;
+}
+@media (max-width: 1190px) {
+  nav:has(.compareLink) {
+    gap: 14px;
+  }
+  .compareLink span {
+    display: none;
+  }
+}
+@media (max-width: 380px) {
+  nav:has(.compareLink) {
+    gap: 8px;
+    font-size: 12px;
+  }
+}
+.compareToggle {
+  padding: 6px 0;
+  background: none;
+  color: inherit;
+  font-size: 13px;
+  gap: 7px;
+}
+.compareToggle:hover,
+.compareToggle[aria-pressed="true"] {
+  background: none;
+  color: var(--green);
+}
+.compareScroll {
+  overflow: auto;
+}
+.comparison {
+  border-spacing: 0;
+  width: 100%;
+  table-layout: fixed;
+  min-width: 650px;
+}
+.comparison th,
+.comparison td {
+  vertical-align: top;
+  text-align: start;
+  padding: 18px;
+  border-bottom: 1px solid #809c934a;
+  overflow-wrap: anywhere;
+  line-height: 1.6;
+}
+.comparison th:first-child {
+  width: 136px;
+  position: sticky;
+  inset-inline-start: 0;
+  background: #f3f8f6;
+  z-index: 1;
+}
+.comparison thead th {
+  position: relative;
+}
+.comparison .close {
+  position: absolute;
+  inset-inline-end: 22px;
+  top: 22px;
+}
+.comparison img {
+  width: 100%;
+  height: 195px;
+  object-fit: contain;
+  background: white;
+  display: block;
+  border-radius: 16px;
+  margin-bottom: 12px;
+}
+.comparison th button:last-child {
+  margin-top: 14px;
+  font-size: 14px;
+}
+[data-theme="dark"] .comparison th:first-child {
+  background: #192b26;
+}
+.productView {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 6%;
+  margin: 15px 0 55px;
+}
+.gallery {
+  position: relative;
+  background: #f4f5f4;
+  border-radius: 23px;
+  overflow: hidden;
+}
+.gallery .openPic {
+  width: 100%;
+  background: none;
+  padding: 20px;
+  cursor: zoom-in;
+  color: #173d32;
+}
+.openPic img {
+  height: clamp(310px, 35vw, 460px);
+  width: 100%;
+  object-fit: contain;
+  mix-blend-mode: multiply;
+}
+.openPic svg {
+  position: absolute;
+  inset-inline-end: 18px;
+  bottom: 18px;
+}
+.prevPic,
+.nextPic,
+.lightbox .close {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  padding: 10px;
+  background: #fffe;
+  color: #194238;
+  border-radius: 50%;
+  border: 1px solid #cad6d1;
+}
+.prevPic {
+  inset-inline-start: 12px;
+}
+.nextPic {
+  inset-inline-end: 12px;
+}
+[dir="rtl"] .lucide-chevron-left {
+  transform: scaleX(-1);
+}
+.lightbox {
+  width: min(920px, 96vw);
+  max-height: 95dvh;
+  background: white;
+}
+.lightbox img {
+  width: 100%;
+  height: 88dvh;
+  object-fit: contain;
+}
+.lightbox .close {
+  top: 36px;
+  inset-inline-end: 14px;
+}
+.thumbnails {
+  display: flex;
+  gap: 10px;
+  margin: 14px 0;
+  overflow: auto;
+}
+.thumbnails button {
+  padding: 4px;
+  background: white;
+  border: 2px solid transparent;
+}
+.thumbnails img {
+  width: 65px;
+  height: 78px;
+  object-fit: contain;
+}
+.thumbnails [aria-pressed="true"] {
+  border-color: var(--green);
+}
+.productInfo h1 {
+  font-size: clamp(26px, 3vw, 40px);
+  text-transform: none;
+  letter-spacing: -1.4px;
+  line-height: 1.12;
+  margin: 10px 0 22px;
+}
+.productInfo .maker {
+  display: inline-block;
+  margin-top: 36px;
+  color: var(--green);
+  font-weight: 650;
+}
+.stock {
+  font-size: 13px;
+  color: var(--green);
+}
+.buy {
+  display: flex;
+  gap: 12px;
+  margin: 20px 0 12px;
+}
+.buy .quantity {
+  margin: 0;
+}
+.buy > button:nth-child(2) {
+  flex: 1;
+  gap: 9px;
+  padding: 12px;
+}
+.productInfo details {
+  border-top: 1px solid #809c934a;
+  margin-top: 20px;
+  padding-top: 20px;
+}
+.productInfo summary {
+  font-size: 17px;
+  font-weight: 650;
+  cursor: pointer;
+}
+.productInfo p {
+  white-space: pre-line;
+  overflow-wrap: anywhere;
+}
+#reviews {
+  scroll-margin-top: 140px;
+}
+@media (max-width: 760px) {
+  .productView {
+    display: block;
+  }
+  .drawerBody {
+    padding: 16px;
+  }
+  .drawer .basketItem {
+    grid-template-columns: 65px minmax(0, 1fr) auto;
+    gap: 9px;
+  }
+  .drawer .basketItem img {
+    width: 65px;
+  }
+  .productInfo .maker {
+    margin-top: 22px;
+  }
+  .buy {
+    gap: 6px;
+  }
+  .buy .quantity {
+    gap: 4px;
+  }
+  .buy > button:nth-child(2) {
+    font-size: 14px;
+    padding: 10px 6px;
+  }
+  .thumbnails img {
+    width: 48px;
+    height: 59px;
+  }
+  .comparison th,
+  .comparison td {
+    padding: 11px;
+  }
+  .comparison th:first-child {
+    width: 92px;
+  }
+  .comparison {
+    min-width: 600px;
+    font-size: 14px;
+  }
+  .comparison .close {
+    padding: 6px;
+    top: 14px;
+    inset-inline-end: 14px;
+  }
+  .comparison img {
+    height: 135px;
+  }
+
+  .openPic img {
+    height: 290px;
+  }
+  .sectionhead .plain {
+    padding: 8px 10px;
+    font-size: 13px;
+  }
+}

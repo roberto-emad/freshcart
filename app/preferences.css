@@ -1,0 +1,517 @@
+.notice {
+  position: relative;
+  min-height: 40px;
+}
+.switches {
+  display: flex;
+  position: absolute;
+  inset-inline-end: max(4%, calc((100vw - 1190px) / 2));
+  align-items: center;
+}
+.switches button {
+  padding: 5px 9px;
+  gap: 6px;
+  background: transparent;
+  color: white;
+  font-size: 13px;
+}
+.switches button:hover {
+  background: #ffffff22;
+}
+.switches button + button {
+  border-inline-start: 1px solid #ffffff40;
+  border-radius: 0;
+}
+.loginArea {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  margin: 14px auto;
+  max-width: 1020px;
+  box-shadow: 0 12px 55px #0323190a;
+  border: 1px solid #dee6e3;
+  border-radius: 26px;
+  overflow: hidden;
+}
+.loginPhoto {
+  background: #f5debe url(/campaign.webp) 80% 50% / cover;
+  min-height: 490px;
+}
+.loginArea .panel {
+  align-self: center;
+  border: none;
+  box-shadow: none;
+  margin: 22px auto;
+  padding: 24px 32px;
+}
+.loginArea .panel h2 {
+  font-size: 32px;
+}
+.loginArea .panel a {
+  font-size: 14px;
+  text-align: center;
+  font-weight: 600;
+}
+.loginArea label,
+.dashboard label {
+  text-transform: none;
+  font-weight: 550;
+  font-size: 14px;
+}
+.inputBox {
+  display: block;
+  position: relative;
+}
+.inputBox input {
+  padding-inline: 14px 42px;
+  font-size: 16px;
+}
+.inputBox input[dir="ltr"] {
+  padding-inline: 42px;
+}
+.inputBox button {
+  background: none;
+  padding: 0;
+  position: absolute;
+  inset-inline-end: 8px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: inherit;
+  width: 32px !important;
+  height: 36px;
+}
+.inputBox button:hover {
+  color: var(--green);
+}
+.dashboard {
+  display: grid;
+  grid-template-columns: 255px minmax(0, 1fr);
+  gap: 5%;
+  align-items: start;
+  margin: 18px auto;
+}
+.accountMenu {
+  border: 1px solid #dfe9e5;
+  border-radius: 20px;
+  padding: 24px 16px;
+}
+.avatar {
+  display: grid;
+  place-items: center;
+  font-size: 28px;
+  font-weight: 700;
+  background: #d6f3e3;
+  color: #006249;
+  border-radius: 50%;
+  width: 62px;
+  height: 62px;
+  margin: 0 auto;
+}
+.accountMenu h2,
+.accountMenu p {
+  text-align: center;
+  overflow-wrap: anywhere;
+  margin: 10px 0;
+}
+.accountMenu h2 {
+  font-size: 21px;
+}
+.accountMenu p {
+  font-size: 13px;
+  margin-bottom: 20px;
+}
+.accountMenu button,
+.accountMenu a {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  justify-content: start;
+  width: 100%;
+  border-radius: 12px;
+  padding: 14px 12px;
+  background: transparent;
+  color: inherit;
+  font-weight: 550;
+}
+.accountMenu :is(a, button):hover,
+.accountMenu [aria-pressed="true"] {
+  background: #eaf6ef;
+  color: #006249;
+}
+.accountBody h1 {
+  text-transform: none;
+  margin: 0 0 24px;
+  letter-spacing: -1.5px;
+}
+.accountBody h2 {
+  font-size: 24px;
+  margin-top: 34px;
+}
+.stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+.stats a {
+  display: grid;
+  border-radius: 19px;
+  background: #e9f6ef;
+  padding: 24px;
+  gap: 8px;
+  font-weight: 550;
+}
+.stats a:nth-child(2) {
+  background: #fff1df;
+}
+.stats a:nth-child(3) {
+  background: #eaf0fb;
+}
+.stats b {
+  font-size: 32px;
+}
+.recent {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 20px 0;
+  border-bottom: 1px solid #dbe6e1;
+  margin-bottom: 15px;
+  overflow-wrap: anywhere;
+}
+.accountForm {
+  display: grid;
+  gap: 18px;
+  max-width: 530px;
+  margin-top: 24px;
+}
+:focus-visible {
+  outline: 3px solid #12aa85;
+  outline-offset: 2px;
+}
+html[dir="rtl"] body,
+[lang="ar"] button[lang="ar"],
+.switches button[lang="ar"] {
+  font-family: "DM Sans Variable", "Noto Sans Arabic Variable", sans-serif;
+}
+html[dir="rtl"]
+  :is(
+    h1,
+    h2,
+    h3,
+    small,
+    .sectionhead h2,
+    .copy h1,
+    .copy small,
+    .accountBody h1,
+    article h3
+  ) {
+  letter-spacing: 0;
+  line-height: 1.45;
+}
+[dir="rtl"]
+  :is(
+    .lucide-arrow-right,
+    .lucide-arrow-left,
+    .lucide-chevron-right,
+    .lucide-arrow-up-right
+  ) {
+  transform: scaleX(-1);
+}
+[dir="rtl"] .campaign0 > img,
+[dir="rtl"] .collection img {
+  transform: scaleX(-1);
+}
+[dir="rtl"] .campaign:not(.campaign0) > img {
+  left: 4%;
+}
+[dir="rtl"] .copy {
+  margin-left: 0;
+  margin-right: 6.2%;
+}
+[dir="rtl"] .copy h1 {
+  line-height: 1.23 !important;
+  font-size: clamp(54px, 5.6vw, 78px);
+}
+[dir="rtl"] .pager {
+  left: 20px;
+  right: auto;
+}
+[dir="rtl"] .notice a {
+  margin: 0 12px 0 0;
+}
+[dir="rtl"] .collection img {
+  left: 0;
+  right: auto;
+}
+[dir="rtl"] .tabs,
+[dir="rtl"] article b,
+[dir="rtl"] .title h2,
+[dir="rtl"] .rating {
+  margin-right: 0;
+  margin-left: auto;
+}
+[dir="rtl"] .sort svg {
+  right: 14px;
+  left: auto;
+}
+[dir="rtl"] .sort select {
+  padding-left: 8px;
+  padding-right: 38px;
+}
+[dir="rtl"] .suggest {
+  right: auto;
+  left: 0;
+}
+[dir="rtl"] footer {
+  text-align: right;
+}
+[dir="rtl"] .mini b {
+  margin-left: 0;
+  margin-right: auto;
+}
+[dir="rtl"] .preview .close {
+  right: auto;
+  left: 12px;
+}
+[dir="rtl"] .campaign .btn {
+  line-height: 1.35;
+}
+[dir="rtl"] article h3 {
+  direction: ltr;
+  text-align: right;
+}
+html[data-theme="dark"] {
+  color-scheme: dark;
+  --surface: #192b26;
+  --edge: #354b43;
+  --light: #eff8f3;
+}
+[data-theme="dark"] body {
+  background: #0e1b18;
+  color: var(--light);
+  --green: #75dbb6;
+}
+[data-theme="dark"]
+  :is(
+    header,
+    .panel,
+    .suggest,
+    .order,
+    dialog,
+    .bill,
+    .filters,
+    .collection,
+    .stats a,
+    .accountMenu,
+    .method:has(:checked),
+    .skeleton div
+  ) {
+  background: var(--surface);
+  color: var(--light);
+  border-color: var(--edge);
+}
+[data-theme="dark"]
+  :is(
+    input,
+    select,
+    .search,
+    .toggle,
+    .tabs button,
+    .plain,
+    .reset,
+    .quantity,
+    .method,
+    .loginArea,
+    .basketTop,
+    .basketItem,
+    .recent,
+    .line,
+    .total
+  ) {
+  border-color: var(--edge);
+  color: var(--light);
+}
+[data-theme="dark"]
+  :is(input, select, .search, .toggle, .tabs button, .plain, .reset) {
+  background: #20352f;
+}
+[data-theme="dark"] .search input {
+  background: none;
+}
+[data-theme="dark"]
+  :is(
+    .tabs button[aria-pressed="true"],
+    .toggle[aria-expanded="true"],
+    article .row button,
+    .logo span,
+    .steps .done span,
+    .accountMenu [aria-pressed="true"],
+    .accountMenu button:hover,
+    .accountMenu a:hover,
+    .suggest a:hover,
+    .success
+  ) {
+  background: #116d54;
+  color: white;
+}
+[data-theme="dark"]
+  :is(
+    .meta,
+    .meta em,
+    p,
+    del,
+    .purchase small,
+    .crumb,
+    .steps,
+    .quantity button,
+    .purchase .textAction
+  ) {
+  color: #b6cac1;
+}
+[data-theme="dark"] :is(.meta span + span, .steps .done) {
+  color: #e5f3ed;
+}
+[data-theme="dark"] :is(.tile, .departments a, .pager, .heart, .steps span) {
+  color: #10392f;
+}
+[data-theme="dark"]
+  :is(.panel a, .active, .title a, small, .back, .sectionhead a, .preview a) {
+  color: #7be4bd;
+}
+[data-theme="dark"] .copy small {
+  color: #10382e;
+}
+[data-theme="dark"] .method:has(:checked) {
+  border-color: var(--green);
+}
+[data-theme="dark"] .preview img {
+  background: white;
+  border-radius: 15px;
+}
+[data-theme="dark"] .quantity button:hover {
+  background: #36544a;
+}
+[data-theme="dark"] .heart[aria-pressed="true"] {
+  color: #ee5060;
+}
+[data-theme="dark"] .campaign .btn {
+  color: white;
+}
+@media (max-width: 1050px) {
+  [dir="rtl"] header .logo {
+    margin: 0 0 0 auto;
+  }
+}
+@media (max-width: 760px) {
+  .notice {
+    justify-content: flex-start;
+    padding: 6px 4%;
+    font-size: 11px;
+  }
+  .notice > a {
+    display: none;
+  }
+  .switches button {
+    padding: 5px 7px;
+    font-size: 12px;
+  }
+  .loginArea,
+  .dashboard {
+    display: block;
+    margin: 0;
+  }
+  .loginPhoto {
+    min-height: 135px;
+    background-position: 75% 19%;
+  }
+  .loginArea .panel {
+    padding: 20px;
+    margin: 0 auto;
+  }
+  .loginArea .panel h2 {
+    font-size: 25px;
+  }
+  .accountMenu {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4px;
+    padding: 12px;
+    margin-bottom: 22px;
+  }
+  .accountMenu :is(.avatar, h2, p) {
+    grid-column: 1/-1;
+    margin: 3px auto;
+  }
+  .accountMenu button,
+  .accountMenu a {
+    padding: 10px 6px;
+    font-size: 13px;
+    gap: 6px;
+  }
+  .stats {
+    gap: 7px;
+  }
+  .stats a {
+    padding: 12px;
+    font-size: 13px;
+  }
+  .stats b {
+    font-size: 25px;
+  }
+  .accountBody h1 {
+    font-size: 27px;
+    margin-bottom: 15px;
+  }
+  .recent {
+    font-size: 13px;
+    flex-wrap: wrap;
+  }
+  .recent span {
+    max-width: 50%;
+  }
+  [dir="rtl"] .copy h1 {
+    font-size: 39px;
+  }
+  [dir="rtl"] .pager {
+    left: 9px;
+  }
+  [dir="rtl"] .collection img {
+    left: -9%;
+  }
+  [dir="rtl"] article .row {
+    padding: 0 0 0 36px;
+  }
+  [dir="rtl"] article .row button {
+    left: 0;
+    right: auto;
+  }
+  [dir="rtl"] .sectionhead h2 {
+    font-size: 20px;
+  }
+  [dir="rtl"] .steps {
+    font-size: 11px;
+  }
+  [dir="rtl"] .steps div {
+    font-size: 11px;
+    gap: 3px;
+  }
+  [dir="rtl"] .copy .btn {
+    padding: 12px 14px;
+  }
+  [dir="rtl"] .campaign:not(.campaign0) > img {
+    left: 3%;
+  }
+}
+[data-theme="dark"] input::placeholder {
+  color: #b6c8c1;
+  opacity: 1;
+}
+.pager span {
+  direction: ltr;
+}
+[data-theme="dark"] header sup {
+  background: #15775f;
+}
+[data-theme="dark"] .active:after {
+  background: #75dbb6;
+}

@@ -1,0 +1,274 @@
+.purchase {
+  padding: 10px 0 45px;
+}
+.purchase h1,
+.vacant h1 {
+  text-transform: none;
+  letter-spacing: -1.6px;
+  margin: 24px 0 32px;
+}
+.purchaseGrid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.65fr) minmax(340px, 1fr);
+  gap: 6%;
+  align-items: start;
+}
+.steps,
+.steps div,
+.quantity,
+.basketTop,
+.sumRow,
+.purchase .textAction,
+.back,
+.delivery h2,
+.method,
+.mini {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.steps {
+  font-size: 14px;
+  font-weight: 600;
+  color: #65716d;
+}
+.steps span {
+  display: grid;
+  place-items: center;
+  background: #eff3f1;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+}
+.steps .done {
+  color: var(--green);
+}
+.done span {
+  background: var(--green);
+  color: white;
+}
+.basketTop,
+.sumRow {
+  justify-content: space-between;
+}
+.basketTop {
+  padding-bottom: 16px;
+  border-bottom: 1px solid #dee6e2;
+}
+.basketItem {
+  display: grid;
+  grid-template-columns: 115px 1fr auto;
+  gap: 22px;
+  padding: 24px 0;
+  border-bottom: 1px solid #dee6e2;
+}
+.basketItem img,
+.mini img {
+  background: #f5f6f5;
+  border-radius: 14px;
+  object-fit: contain;
+  width: 115px;
+  height: 134px;
+}
+.basketItem > div:last-child {
+  text-align: right;
+  display: flex;
+  flex-direction: column;
+  align-items: end;
+  justify-content: space-between;
+}
+.basketItem a {
+  font-weight: 650;
+  font-size: 17px;
+  letter-spacing: -0.3px;
+}
+.purchase small {
+  display: block;
+  font-weight: 400;
+  color: #5b7069;
+  margin: 6px 0 0;
+}
+.quantity {
+  border: 1px solid #d5e0dc;
+  width: fit-content;
+  border-radius: 12px;
+  margin-top: 20px;
+  font-weight: 600;
+}
+.quantity button,
+.purchase .textAction {
+  background: none;
+  color: #395849;
+  padding: 10px;
+}
+.purchase .textAction {
+  padding: 6px 0;
+  gap: 6px;
+  font-size: 14px;
+}
+.purchase .textAction:hover {
+  color: #a44025;
+}
+.quantity button:hover {
+  background: #edf7f2;
+}
+.bill {
+  background: #f1f7f4;
+  border-radius: 22px;
+  padding: 28px;
+  position: sticky;
+  top: 110px;
+}
+.bill h2,
+.delivery h2 {
+  font-size: 23px;
+  margin: 0 0 22px;
+}
+.sumRow {
+  margin: 22px 0;
+}
+.total {
+  padding-top: 20px;
+  border-top: 1px solid #ccdcd3;
+  font-size: 18px;
+}
+.total strong {
+  font-size: 23px;
+  letter-spacing: -0.7px;
+}
+.bill button,
+.bill .btn {
+  width: 100%;
+  padding: 16px;
+}
+.back {
+  color: var(--green);
+  font-weight: 650;
+  margin-top: 24px;
+}
+.mini {
+  margin: 15px 0;
+  font-size: 13px;
+}
+.mini img {
+  width: 52px;
+  height: 62px;
+  background: white;
+}
+.mini b {
+  margin-left: auto;
+  white-space: nowrap;
+}
+.delivery label {
+  text-transform: none;
+  font-weight: 550;
+  font-size: 14px;
+}
+.delivery select {
+  display: block;
+  width: 100%;
+  margin: 9px 0 18px;
+}
+.addressFields {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+  margin-bottom: 32px;
+}
+.addressFields label:last-child {
+  grid-column: 1/-1;
+}
+.method {
+  border: 1px solid #d7e0dc;
+  padding: 17px;
+  border-radius: 14px;
+  margin: 12px 0;
+  cursor: pointer;
+}
+.method:has(:checked) {
+  background: #f1f9f5;
+  border-color: var(--green);
+}
+.method input {
+  width: 18px;
+  height: 18px;
+  accent-color: var(--green);
+  margin: 0;
+}
+.delivery p {
+  margin-bottom: 32px;
+  overflow-wrap: anywhere;
+}
+.vacant {
+  text-align: center;
+  padding: 80px 0;
+}
+.vacant .btn {
+  margin: 24px auto;
+}
+.confirm {
+  width: min(94%, 420px);
+  padding: 30px;
+}
+.confirm h2 {
+  margin: 0;
+}
+.success {
+  background: #e2f6eb;
+  padding: 20px;
+  border-radius: 15px;
+}
+@media (max-width: 820px) {
+  .purchaseGrid {
+    display: block;
+  }
+  .bill {
+    position: static;
+    margin-top: 34px;
+    padding: 22px;
+  }
+  .steps,
+  .steps div {
+    gap: 5px;
+    font-size: 12px;
+  }
+  .steps span {
+    width: 22px;
+    height: 22px;
+  }
+  .purchase h1 {
+    font-size: 31px;
+    margin: 22px 0;
+  }
+  .basketItem {
+    grid-template-columns: 76px minmax(0, 1fr) auto;
+    gap: 10px;
+  }
+  .basketItem img {
+    width: 76px;
+    height: 100px;
+  }
+  .basketItem a,
+  .basketItem b {
+    font-size: 14px;
+  }
+  .basketItem .textAction {
+    font-size: 12px;
+  }
+  .quantity {
+    gap: 6px;
+  }
+  .addressFields {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+  .addressFields input {
+    font-size: 16px;
+  }
+  .delivery h2 {
+    font-size: 21px;
+  }
+  .purchase {
+    padding-bottom: 0;
+  }
+}
